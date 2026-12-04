@@ -1,31 +1,73 @@
 :root {
   --text-color: #f18d0b;
- --backround-color: #131211;
+  --backround-color: #131211;
 }
 
-
-
-
-body{
+body {
   background-color: var(--backround-color);
   color: floralwhite;
-  grid-template-columns:repeat(2, 1fr) ;
-  grid-template-rows:repeat(100px) ;
-  display: grid;
-  font-family: "Koh Santepheap",sans-serif;
+  display: block;
+  font-family: "Koh Santepheap", sans-serif;
 }
 
-h1{display: grid;grid-column-start: 1;grid-column-end: auto;grid-row-start: 1;grid-row-end: auto;color: var(--text-color) ;}
+h1 {
+  display: grid;
+  grid-column-start: 1;
+  grid-column-end: auto;
+  grid-row-start: 1;
+  grid-row-end: auto;
+  color: var(--text-color);
+}
 
+.top {
+  border: 1px solid #FF9500;
+  display: grid;
+  grid-column-start: 2;
+  grid-column-end: auto;
+  grid-row-start: 1;
+  grid-row-end: auto;
+  font-family: "Koh Santepheap", sans-serif;
+  font-weight: 300;
+}
 
-.top{border: 1px solid #FF9500;display: grid;grid-column-start: 2;grid-column-end: auto;grid-row-start: 1;grid-row-end: q;font-family:  "Koh Santepheap", sans-serif;font-weight: 300;}
+footer {
+  display: grid;
+  grid-column-start: 2;
+  grid-column-end: auto;
+  grid-row-start: 4;
+  grid-row-end: auto;
+}
 
-footer{display: grid;grid-column-start: 2;grid-column-end: auto;grid-row-start: 4;grid-row-end: auto;}
+#task {
+  height: 200px;
+  width: 250px;
+  border: #FF9500 solid 3px;
+  display: grid;
+  grid-column-start: 1;
+  grid-column-end: auto;
+  grid-row-start: 2;
+  grid-row-end: auto;
+}
 
-div{display: grid;grid-column-start: 1;grid-column-end: auto;grid-row-start: 2;grid-row-end: auto;}
+#Game {
+  height: 200px;
+  width: 250px;
+  border: #FF9500 solid 3px;
+  display: grid;
+  grid-column-start: 1;
+  grid-column-end: auto;
+  grid-row-start: 3;
+  grid-row-end: auto;
+}
 
-img{height: 200px;width: 250px;display: grid;grid-column-start: 1;grid-column-end: 1;grid-row-start: 2;grid-row-end: 2;border: #FF9500 solid 3px;}
-#Game{display: grid;grid-column-start: 1;grid-column-end: auto;grid-row-start: 4;grid-row-end: 4;height: 200px;width: 250px;border: #FF9500 solid 3px;margin-top: 20px;}
+main {
+  display: grid;
+  grid-template-columns: repeat(2, (0, 1fr));
+}
+
+.top:nth-of-type(2) {
+  grid-row-start: 2;
+}
 
 .koh-santepheap-black {
   font-family: "Koh Santepheap", serif;
