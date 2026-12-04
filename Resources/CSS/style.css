@@ -1,11 +1,11 @@
 :root {
-  --text-color: #f18d0b;
-  --backround-color: #131211;
+  --text-color: hsl(34, 91%, 49%);
+  --backround-color: hsl(30, 6%, 7%);
 }
 
 body {
   background-color: var(--backround-color);
-  color: rgb(228, 225, 219);
+  color: hsl(40, 14%, 88%);
   display: block;
   font-family: "Koh Santepheap", sans-serif;
 }
@@ -20,7 +20,7 @@ h1 {
 }
 
 .top {
-  border: 1px solid #FF9500;
+  border: 1px solid hsl(35, 100%, 50%);
   display: grid;
   grid-column-start: 2;
   grid-column-end: auto;
@@ -39,9 +39,9 @@ footer {
 }
 
 #task {
-  height: 200px;
-  width: 250px;
-  border: #FF9500 solid 3px;
+  height: 400px;
+  width: 450px;
+  border: hsl(35, 100%, 50%) solid 3px;
   display: grid;
   grid-column-start: 1;
   grid-column-end: auto;
@@ -50,12 +50,12 @@ footer {
 }
 
 #Game {
-  height: 200px;
-  width: 250px;
-  border: #FF9500 solid 3px;
+  height: 400px;
+  width: 450px;
+  border: hsl(35, 100%, 50%) solid 3px;
   display: grid;
   grid-column-start: 1;
-  grid-column-end: auto;
+  grid-column-end: 1;
   grid-row-start: 3;
   grid-row-end: auto;
 }
