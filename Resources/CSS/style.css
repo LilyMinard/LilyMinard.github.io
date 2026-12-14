@@ -6,8 +6,16 @@
 body {
   background-color: var(--backround-color);
   color: hsl(40, 14%, 88%);
-  display: block;
+  display: grid;
   font-family: "Koh Santepheap", sans-serif;
+  grid-template-columns: 1fr;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 450px 1fr;
+  grid-template-rows: auto auto 1fr;
+  gap: 20px;
 }
 
 h1 {
@@ -21,52 +29,47 @@ h1 {
 
 .top {
   border: 1px solid hsl(35, 100%, 50%);
-  display: grid;
-  grid-column-start: 2;
-  grid-column-end: auto;
-  grid-row-start: 1;
-  grid-row-end: 4;
+  grid-column: 3;
+  grid-column-end:3;
+  grid-row: 1;
   font-family: "Koh Santepheap", sans-serif;
   font-weight: 300;
 }
 
 footer {
-  display: grid;
   grid-column-start: 2;
-  grid-column-end: auto;
-  grid-row-start: 5;
-  grid-row-end: 5;
-}
-
-#task {
-  height: 400px;
-  width: 450px;
-  border: hsl(35, 100%, 50%) solid 3px;
+  grid-column-end: 2;
+  grid-row: 3;
+  grid-row-end: 3;
+  margin: 20px;
   display: grid;
-  grid-column-start: 1;
-  grid-column-end: auto;
-  grid-row-start: 2;
-  grid-row-end: auto;
 }
 
+
+
+
+#tasklink {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#GameLink {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+#task,
 #Game {
   height: 400px;
   width: 450px;
   border: hsl(35, 100%, 50%) solid 3px;
-  display: grid;
-  grid-column-start: 1;
-  grid-column-end: 1;
-  grid-row-start: 3;
-  grid-row-end: auto;
-}
-
-main {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: block;
+  position: relative;
+  z-index: 1;
 }
 
 .top:nth-of-type(2) {
-  grid-row-start: 2;
+  grid-row: 2;
 }
 
 .koh-santepheap-black {
@@ -78,6 +81,28 @@ main {
 .button {
   background-color: var(--text-color);
   color: var(--backround-color);
-  padding: 5px;;
+  padding: 5px;
   cursor: pointer;
+}
+
+#tasklink,
+#GameLink {
+  position: relative;
+}
+
+.image-text {
+  position: absolute;
+  left: 10px;
+  bottom: 20px;
+  background-color: hsl(35, 100%, 50%);
+  color: black;
+  padding: 8px;
+  transform: translateX(-180px);
+  transition: 1s;
+  z-index: 0;
+}
+
+#tasklink.show-text .image-text,
+#GameLink.show-text .image-text {
+  transform: translateX(460px);
 }
