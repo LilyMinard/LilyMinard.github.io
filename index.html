@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
 
   <script src="Resources/Scripts/script.js" defer></script>
@@ -18,6 +19,8 @@
   <main>
     <section class="top">
       <h3 id="About">About Me</h3>
+      <p>My name is Lilith Minard. 
+        I am a student learning programming in my CTE program.</p>
     </section>
 
     <section class="top">
@@ -40,19 +43,33 @@
               <i class="fa-solid fa-laptop-code"></i>
             </td>
           </tr>
+           <tr>
+            <td class="skill">
+              Basic JavaScript
+              <i class="fa-solid fa-laptop-code"></i>
+            </td>
+          </tr>
         </tbody>
       </table>
     </section>
 
-    <a id="tasklink" href="https://lilyminard.github.io/Games/" target="_blank">
-      <img id="task" src="Resources/Images/Screenshot 2026-12-04 114000.png">
+    <div id="tasklink" class="project-card">
+      <a class="project-image-link" href="https://lilyminard.github.io/Games/" target="_blank">
+        <img id="task" src="Resources/Images/Screenshot 2026-12-04 114000.png">
+      </a>
       <span class="image-text">My Game Project</span>
-    </a>
+      <div class="image-text image-placeholder"><p>This is my game site ive named Gamey it currently contains 2 games snake with a random map selection script and a simple endless runner with a dash and double jump function </p></div>
+      <button class="slide-back" type="button" aria-label="Slide game project description back"></button>
+    </div>
 
-    <a id="GameLink" href="https://lilyminard.github.io/TimeMangement/" target="_blank">
-      <img id="Game" src="Resources/Images/Game.png">
+    <div id="GameLink" class="project-card">
+      <a class="project-image-link" href="https://lilyminard.github.io/TimeMangement/" target="_blank">
+        <img id="Game" src="Resources/Images/Game.png">
+      </a>
       <span class="image-text">My Task App</span>
-    </a>
+      <div class="image-text image-placeholder"><p>This is my task management app where I can organize my daily tasks in a checklist fashion and delete them once completed and add more as needed </p></div>
+      <button class="slide-back" type="button" aria-label="Slide task app description back"></button>
+    </div>
 
     <footer> 
       <h5>Contact Me</h5>
