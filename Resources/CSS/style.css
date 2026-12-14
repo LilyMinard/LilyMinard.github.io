@@ -25,7 +25,7 @@ h1 {
   grid-column-start: 2;
   grid-column-end: auto;
   grid-row-start: 1;
-  grid-row-end: auto;
+  grid-row-end: 4;
   font-family: "Koh Santepheap", sans-serif;
   font-weight: 300;
 }
@@ -34,8 +34,8 @@ footer {
   display: grid;
   grid-column-start: 2;
   grid-column-end: auto;
-  grid-row-start: 4;
-  grid-row-end: auto;
+  grid-row-start: 5;
+  grid-row-end: 5;
 }
 
 #task {
