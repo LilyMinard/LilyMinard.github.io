@@ -66,6 +66,22 @@ footer {
   display: block;
   position: relative;
   z-index: 1;
+  transition: 2s;
+}
+
+#task:hover,
+#Game:hover {
+  border: hsl(22, 95%, 50%) solid 3px;
+  animation: card-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes card-pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.02);
+  }
 }
 
 .top:nth-of-type(2) {
