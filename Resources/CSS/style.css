@@ -193,3 +193,10 @@ footer {
    justify-self: center;
   }
 }
+@media (min-width: 1200px) {
+  top:first-of-type {
+    width: 450px;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
