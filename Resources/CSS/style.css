@@ -43,6 +43,7 @@ footer {
   grid-row-end: 3;
   margin: 20px;
   display: grid;
+  max-width: 450px;
 }
 
 
@@ -185,4 +186,10 @@ footer {
   margin-right: 0;
   white-space: normal;
   overflow-wrap: break-word;
+}
+
+@media (min-width: 1000px) {
+  footer {
+   justify-self: center;
+  }
 }
